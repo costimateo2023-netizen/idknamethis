@@ -1,0 +1,13 @@
+/* betterdiscord.css - Popouts, Menüs und Modals */
+
+[class*="menu_"] [class*="colorDefault_"][class*="focused_"],
+[class*="menu_"] [class*="colorDefault_"]:hover {
+  background-color: var(--nb-accent, #2780e6) !important;
+  color: #ffffff !important;
+}
+
+[class*="userPopoutOuter_"],
+[class*="userProfileModalOuter_"] {
+  background-color: rgba(6, 14, 34, 0.9) !important;
+  backdrop-filter: blur(8px);
+}
