@@ -1,0 +1,69 @@
+/* main.css - Nachtblau Basis */
+
+:root {
+  --nb-accent: #2780e6;
+  --nb-accent-hover: #1e63b3;
+  --nb-bg-image: url("https://raw.githubusercontent.com/costimateo2023-netizen/idknamethis/main/DEAR_GOD.jpg");
+  --nb-shading: rgba(6, 14, 34, 0.62);
+  --nb-sidebar-bg: rgba(6, 14, 34, 0.74);
+  --nb-chat-bg: rgba(5, 10, 24, 0.48);
+  --nb-input-bg: rgba(10, 22, 48, 0.85);
+}
+
+/* Hintergrundbild über das ganze Fenster */
+[class*="appMount_"]::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-image: var(--nb-bg-image);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Abdunklung über das Bild für gute Lesbarkeit */
+[class*="appMount_"]::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: var(--nb-shading);
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Container transparent machen, damit das Bild durchscheint */
+[class*="bg_"],
+[class*="app_"],
+[class*="layers_"],
+[class*="layer_"],
+[class*="container_"],
+[class*="chat_"],
+[class*="chatContent_"],
+[class*="content_"] {
+  background-color: transparent !important;
+}
+
+/* Seitenleisten & Chat-Bereich */
+[class*="sidebar_"],
+[class*="members_"],
+[class*="guilds_"] {
+  background-color: var(--nb-sidebar-bg) !important;
+}
+
+[class*="messagesWrapper_"] {
+  background-color: var(--nb-chat-bg) !important;
+}
+
+/* Eingabefeld */
+[class*="channelTextArea_"] [class*="scrollableContainer_"] {
+  background-color: var(--nb-input-bg) !important;
+}
+
+/* Aktives Element / Kanal */
+[class*="modeSelected_"] [class*="link_"],
+[class*="interactiveSelected_"] {
+  background-color: rgba(39, 128, 230, 0.35) !important;
+  color: #ffffff !important;
+}
